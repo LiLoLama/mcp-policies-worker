@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pol-001",
+    "title": "Access Control Policy",
+    "text": "Defines access control rules for internal systems.",
+    "tags": ["security", "access", "iam"]
+  },
+  {
+    "id": "pol-002",
+    "title": "Data Retention Policy",
+    "text": "Specifies retention periods and deletion procedures.",
+    "tags": ["data", "retention", "compliance"]
+  },
+  {
+    "id": "pol-003",
+    "title": "Incident Response Policy",
+    "text": "Outlines incident response roles and escalation paths.",
+    "tags": ["security", "incident", "response"]
+  },
+  {
+    "id": "pol-004",
+    "title": "Privacy Policy",
+    "text": "Describes how personal data is processed and protected.",
+    "tags": ["privacy", "gdpr", "data"]
+  },
+  {
+    "id": "pol-005",
+    "title": "Acceptable Use Policy",
+    "text": "Defines acceptable use of company resources.",
+    "tags": ["acceptable-use", "hr", "compliance"]
+  }
+]
